@@ -7,5 +7,4 @@
 - [[Установка и запуск|Setup]]
 
 ### Контакты
-- **Разработчики:** Группа ИНБО-30-23
 - **Поддержка:** [GitHub Issues](https://github.com/CkVaZZaR/github-compare/issues)
